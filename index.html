@@ -1,313 +1,167 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rachit Srivastava — Founding Engineer</title>
-<meta property="og:title" content="Rachit Srivastava — Backend & Infrastructure Engineer">
-<meta property="og:description" content="Founding Engineer at Lotus building backend and infrastructure for prediction markets. Previously built Solana data systems, developer tools, and execution pipelines.">
-<meta property="og:image" content="https://res.cloudinary.com/dn4iiiiqz/image/upload/f_jpg/Screenshot_2026-05-29_at_9.20.19_PM_bcndpt">
-<meta name="twitter:image" content="https://res.cloudinary.com/dn4iiiiqz/image/upload/f_jpg/Screenshot_2026-05-29_at_9.20.19_PM_bcndpt">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://www.rachit.fun">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Rachit Srivastava — Backend & Infrastructure Engineer">
-<meta name="twitter:description" content="Founding Engineer at Lotus building backend and infrastructure for prediction markets. Previously built Solana data systems, developer tools, and execution pipelines.">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rachit Srivastava — Software Engineer | Full Stack &amp; Backend</title>
+<meta content="Software engineer building full-stack web applications, APIs, developer tools, AI-powered automation and real-time data systems. TypeScript, React, Next.js, Node.js and PostgreSQL." name="description"/>
+<meta content="Rachit Srivastava — Software Engineer | Full Stack &amp; Backend" property="og:title"/>
+<meta content="Software engineer building full-stack web applications, APIs, developer tools, AI-powered automation and real-time data systems. TypeScript, React, Next.js, Node.js and PostgreSQL." property="og:description"/>
+<meta content="https://res.cloudinary.com/dn4iiiiqz/image/upload/f_jpg/Screenshot_2026-05-29_at_9.20.19_PM_bcndpt" property="og:image"/>
+<meta content="https://res.cloudinary.com/dn4iiiiqz/image/upload/f_jpg/Screenshot_2026-05-29_at_9.20.19_PM_bcndpt" name="twitter:image"/>
+<meta content="website" property="og:type"/>
+<meta content="https://www.rachit.fun" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Rachit Srivastava — Software Engineer | Full Stack &amp; Backend" name="twitter:title"/>
+<meta content="Software engineer building full-stack web applications, APIs, developer tools, AI-powered automation and real-time data systems. TypeScript, React, Next.js, Node.js and PostgreSQL." name="twitter:description"/>
 
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<!-- Vercel Web Analytics -->
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
 <style>
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
 :root {
-  --bg: #060606;
-  --surface: #0d0d0d;
-  --card: #111111;
-  --border: #1a1a1a;
-  --border-hover: #2a2a2a;
-  --text: #d4d4d4;
-  --text-dim: #5a5a5a;
-  --text-bright: #ffffff;
-  --accent: #00ff88;
-  --accent-dim: rgba(0, 255, 136, 0.06);
-  --accent-border: rgba(0, 255, 136, 0.12);
-  --accent-glow: rgba(0, 255, 136, 0.03);
-  --font: 'JetBrains Mono', monospace;
+  --bg: #0b0b0b;
+  --text: #ededed;
+  --dim: #8a8a8a;
+  --faint: #5a5a5a;
+  --line: #1c1c1c;
+  --accent: #9be9a8;
+  --sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
 }
 
-html { scroll-behavior: smooth; }
-body { font-family: var(--font); background: var(--bg); color: var(--text); font-size: 13px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
-::selection { background: var(--accent); color: var(--bg); }
-a { color: var(--accent); text-decoration: none; transition: all 0.2s ease; }
-a:hover { opacity: 0.75; }
+html, body { height: 100%; }
+body {
+  font-family: var(--sans);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--text); color: var(--bg); }
+a { color: inherit; text-decoration: none; transition: color .2s ease, opacity .2s ease; }
+a:focus-visible { outline: 1px solid var(--text); outline-offset: 3px; }
 
-.hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 0 10vw; position: relative; overflow: hidden; }
-.hero::before { content: ''; position: absolute; top: -200px; right: -200px; width: 600px; height: 600px; background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%); pointer-events: none; }
-.hero-label { font-size: 11px; letter-spacing: 4px; text-transform: uppercase; color: var(--accent); margin-bottom: 24px; font-weight: 500; }
-.hero-name { font-size: clamp(40px, 7vw, 80px); font-weight: 700; color: var(--text-bright); letter-spacing: -2px; line-height: 1.05; margin-bottom: 24px; }
-.hero-desc { font-size: 15px; color: var(--text-dim); max-width: 560px; line-height: 1.9; margin-bottom: 40px; font-weight: 300; }
-.hero-links { display: flex; gap: 24px; flex-wrap: wrap; }
-.hero-links a { font-size: 12px; color: var(--text-dim); letter-spacing: 1px; padding: 10px 0; border-bottom: 1px solid var(--border); transition: all 0.3s ease; }
-.hero-links a:hover { color: var(--accent); border-color: var(--accent); opacity: 1; }
-.hero-stack { margin-top: 48px; font-size: 11px; color: var(--text-dim); letter-spacing: 0.5px; line-height: 2.2; max-width: 700px; font-weight: 300; }
-.scroll-hint { position: absolute; bottom: 40px; left: 10vw; font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-dim); animation: pulse 2s ease-in-out infinite; }
-@keyframes pulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 0.8; } }
+.page {
+  min-height: 100vh;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 7vh 6vw;
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 8vw;
+  align-items: center;
+}
 
-section { padding: 100px 10vw; }
-.section-label { font-size: 10px; font-weight: 600; letter-spacing: 4px; text-transform: uppercase; color: var(--text-dim); margin-bottom: 48px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+/* ---------- left ---------- */
+.intro { display: flex; flex-direction: column; gap: 28px; }
+.tag { font-family: var(--mono); font-size: 11px; color: var(--dim); letter-spacing: .04em; display: flex; align-items: center; gap: 8px; }
+.dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px var(--accent); animation: pulse 2.4s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: .35; } }
+h1 { font-size: clamp(28px, 3.4vw, 40px); font-weight: 600; letter-spacing: -.035em; line-height: 1.1; }
+h1 span { color: var(--dim); font-weight: 500; }
+.bio { color: var(--dim); max-width: 400px; font-size: 14.5px; }
+.bio b { color: var(--text); font-weight: 500; }
+.links { display: flex; flex-wrap: wrap; gap: 6px 18px; font-family: var(--mono); font-size: 12px; }
+.links a { color: var(--dim); }
+.links a:hover { color: var(--text); }
+.links a::after { content: ' ↗'; color: var(--faint); }
+.stack { font-family: var(--mono); font-size: 11px; color: var(--faint); line-height: 1.9; max-width: 400px; }
 
-.exp-item { display: grid; grid-template-columns: 180px 1fr; gap: 40px; padding: 32px 0; border-bottom: 1px solid var(--border); }
-.exp-date { font-size: 11px; color: var(--text-dim); padding-top: 4px; }
-.exp-company { font-size: 15px; font-weight: 600; color: var(--text-bright); margin-bottom: 4px; }
-.exp-company a { color: var(--text-bright); }
-.exp-company a:hover { color: var(--accent); opacity: 1; }
-.exp-role { font-size: 12px; color: var(--accent); margin-bottom: 10px; font-weight: 400; }
-.exp-desc { font-size: 12px; color: var(--text-dim); line-height: 1.9; }
+/* ---------- right ---------- */
+.content { display: flex; flex-direction: column; gap: 30px; }
+h2 { font-family: var(--mono); font-size: 11px; font-weight: 400; color: var(--faint); letter-spacing: .08em; margin-bottom: 8px; }
+.row {
+  display: flex; align-items: baseline; gap: 12px;
+  padding: 7px 0; border-bottom: 1px solid var(--line);
+}
+.row:last-child { border-bottom: 0; }
+.row .name { font-weight: 500; white-space: nowrap; }
+.row .desc { color: var(--dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 1; min-width: 0; }
+.row .meta { font-family: var(--mono); font-size: 11px; color: var(--faint); white-space: nowrap; margin-left: auto; }
+a.row:hover .name { color: var(--accent); }
+a.row:hover .meta { color: var(--dim); }
+a.row .name::after { content: ' ↗'; font-size: 11px; color: var(--faint); }
 
-.projects-section { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-.project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; }
-.project-card { background: var(--card); border: 1px solid var(--border); padding: 36px; transition: all 0.3s ease; position: relative; }
-.project-card:hover { border-color: var(--border-hover); background: #131313; }
-.project-card::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 2px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform 0.4s ease; }
-.project-card:hover::before { transform: scaleX(1); }
-.project-num { font-size: 10px; color: var(--text-dim); letter-spacing: 2px; margin-bottom: 16px; }
-.project-name { font-size: 18px; font-weight: 600; color: var(--text-bright); margin-bottom: 6px; }
-.project-tagline { font-size: 12px; color: var(--accent); margin-bottom: 16px; font-weight: 400; }
-.project-desc { font-size: 12px; color: var(--text-dim); line-height: 1.9; margin-bottom: 20px; }
-.project-links { display: flex; gap: 10px; margin-bottom: 16px; }
-.project-links a { font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-dim); border: 1px solid var(--border); padding: 5px 14px; transition: all 0.2s ease; }
-.project-links a:hover { color: var(--accent); border-color: var(--accent-border); opacity: 1; }
-.project-tech { display: flex; flex-wrap: wrap; gap: 6px; }
-.project-tech span { font-size: 9px; letter-spacing: 0.5px; color: var(--text-dim); background: var(--accent-dim); border: 1px solid var(--accent-border); padding: 3px 10px; }
+footer { font-family: var(--mono); font-size: 11px; color: var(--faint); }
 
-.stack-section { text-align: center; padding: 80px 10vw; }
-.stack-text { font-size: 13px; color: var(--text-dim); letter-spacing: 1px; line-height: 2.4; max-width: 700px; margin: 0 auto; }
+/* fade in */
+.intro > *, .content > * { opacity: 0; transform: translateY(6px); animation: in .6s ease forwards; }
+.intro > *:nth-child(2) { animation-delay: .05s; } .intro > *:nth-child(3) { animation-delay: .1s; }
+.intro > *:nth-child(4) { animation-delay: .15s; } .intro > *:nth-child(5) { animation-delay: .2s; }
+.content > *:nth-child(1) { animation-delay: .2s; } .content > *:nth-child(2) { animation-delay: .28s; }
+.content > *:nth-child(3) { animation-delay: .36s; }
+@keyframes in { to { opacity: 1; transform: none; } }
 
-.edu-name { font-size: 16px; font-weight: 600; color: var(--text-bright); margin-bottom: 6px; }
-.edu-detail { font-size: 12px; color: var(--text-dim); }
-
-footer { padding: 80px 10vw; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; }
-.footer-left { font-size: 14px; color: var(--text-bright); font-weight: 500; }
-.footer-left span { color: var(--text-dim); font-weight: 300; font-size: 12px; display: block; margin-top: 4px; }
-.footer-links { display: flex; gap: 24px; }
-.footer-links a { font-size: 11px; color: var(--text-dim); letter-spacing: 1px; transition: color 0.2s; }
-.footer-links a:hover { color: var(--accent); opacity: 1; }
-
+/* single screen on desktop */
+@media (min-width: 901px) and (min-height: 640px) {
+  body { overflow: hidden; }
+  .page { height: 100vh; }
+}
 @media (max-width: 900px) {
-  .hero { padding: 0 6vw; } section { padding: 80px 6vw; }
-  .project-grid { grid-template-columns: 1fr; }
-  .exp-item { grid-template-columns: 1fr; gap: 8px; }
-  footer { padding: 60px 6vw; }
+  .page { grid-template-columns: 1fr; gap: 48px; padding: 56px 24px; align-items: start; }
+  .row .desc { display: none; }
 }
-@media (max-width: 600px) {
-  .hero { padding: 0 24px; min-height: 90vh; } section { padding: 60px 24px; }
-  .hero-name { letter-spacing: -1px; } .project-card { padding: 24px; }
-  footer { padding: 40px 24px; flex-direction: column; align-items: flex-start; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; opacity: 1 !important; transform: none !important; }
 }
 </style>
 </head>
 <body>
+<main class="page">
 
-<div class="hero">
-  <div class="hero-label">Backend & Infrastructure Engineer — Prediction Markets, Web3 & Data Systems</div>
-  <h1 class="hero-name">Rachit<br>Srivastava</h1>
-  <p class="hero-desc">Founding Engineer at Lotus building backend and infrastructure for prediction markets. Previously built Solana data systems, developer tools, and execution pipelines.</p>
-  <div class="hero-links">
-    <a href="/resume.pdf" target="_blank" rel="noopener">resume</a>
-    <a href="mailto:rachitsrivastava76@gmail.com">email</a>
-    <a href="https://x.com/Rachit_twts" target="_blank" aria-label="X"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.847h-7.406l-5.8-7.58-6.636 7.58H.476l8.6-9.821L0 1.153h7.594l5.243 6.933zm-1.29 19.491h2.039L6.486 3.24H4.298z"/></svg></a>
-    <a href="https://linkedin.com/in/rachit-dhh" target="_blank">linkedin</a>
-    <a href="https://github.com/RachitSrivastava12" target="_blank">github</a>
-  </div>
-  <div class="hero-stack">typescript · javascript · node.js · postgres · redis · APIs · backend systems · prediction markets · execution infrastructure · solana · anchor · rpc · indexers · data pipelines · graphql · docker</div>
-  <div class="scroll-hint">&#8595; scroll</div>
-</div>
+  <section class="intro">
+    <div class="tag"><span class="dot"></span>founding engineer @ lotus</div>
+    <h1>rachit srivastava<br/><span>software engineer.</span></h1>
+    <p class="bio">i build <b>backend services</b>, <b>real-time data pipelines</b> and <b>developer tools</b> — taking products from idea to production. experience across ai automation, fintech and solana.</p>
+    <nav class="links">
+      <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">resume</a>
+      <a href="https://github.com/RachitSrivastava12" target="_blank" rel="noopener noreferrer">github</a>
+      <a href="https://x.com/Rachit_twts" target="_blank" rel="noopener noreferrer">x</a>
+      <a href="https://linkedin.com/in/rachit-dhh" target="_blank" rel="noopener noreferrer">linkedin</a>
+      <a href="mailto:rachitsrivastava76@gmail.com">email</a>
+    </nav>
+    <p class="stack">typescript · react · next.js · node.js · postgresql · redis · kafka · websockets · docker</p>
+  </section>
 
-<section>
-  <div class="section-label">Experience</div>
-  <div class="exp-item">
-    <div class="exp-date">Mar 2026 – Present</div>
+  <section class="content">
     <div>
-      <div class="exp-company"><a href="https://uselotus.xyz" target="_blank" rel="noreferrer">Lotus</a></div>
-      <div class="exp-role">Founding Engineer</div>
-      <div class="exp-desc">Building backend systems and core infrastructure for a prediction-market startup. Working across market data, execution workflows, APIs, and integrations, while partnering directly with the founding team on architecture and product decisions.</div>
+      <h2>work</h2>
+      <a class="row" href="https://uselotus.xyz" target="_blank" rel="noopener noreferrer"><span class="name">lotus</span><span class="desc">founding engineer</span><span class="meta">mar 2026 – now</span></a>
+      <a class="row" href="https://traceback.cc" target="_blank" rel="noopener noreferrer"><span class="name">traceback</span><span class="desc">ai &amp; test automation</span><span class="meta">feb – mar 2026</span></a>
+      <a class="row" href="https://www.opsonchain.com/" target="_blank" rel="noopener noreferrer"><span class="name">opsonchain</span><span class="desc">market data pipelines</span><span class="meta">2025 – 2026</span></a>
+      <div class="row"><span class="name">freelance</span><span class="desc">backend &amp; data systems</span><span class="meta">2024 – 2026</span></div>
     </div>
-  </div>
-    
-  <div class="exp-item">
-    <div class="exp-date">Jul 2025 – Jan 2026</div>
+
     <div>
-      <div class="exp-company"><a href="https://www.opsonchain.com/" target="_blank">Opsonchain</a></div>
-      <div class="exp-role">Developer</div>
-      <div class="exp-desc">Built a Solana VWAP execution pipeline. Ingested, normalized, and served clean on-chain market data. Honorable Mention at the Solana Cypherpunk Hackathon.</div>
+      <h2>projects</h2>
+      <a class="row" href="https://www.intelleum.in/" target="_blank" rel="noopener noreferrer"><span class="name">intelleum</span><span class="desc">mev entity intelligence</span><span class="meta">$5k grant</span></a>
+      <a class="row" href="https://prophet-lilac.vercel.app/" target="_blank" rel="noopener noreferrer"><span class="name">prophet</span><span class="desc">prediction markets dashboard</span><span class="meta">1.6k markets</span></a>
+      <a class="row" href="https://www.npmjs.com/package/quicknode-solana-kit" target="_blank" rel="noopener noreferrer"><span class="name">quicknode-solana-kit</span><span class="desc">typescript sdk</span><span class="meta">npm</span></a>
+      <a class="row" href="https://signal-six-lime.vercel.app/" target="_blank" rel="noopener noreferrer"><span class="name">signal terminal</span><span class="desc">kafka streaming analytics</span><span class="meta">live</span></a>
+      <a class="row" href="https://www.solref.fun/" target="_blank" rel="noopener noreferrer"><span class="name">solref</span><span class="desc">solana systems reference</span><span class="meta">open source</span></a>
+      <a class="row" href="https://dec-clust.vercel.app/" target="_blank" rel="noopener noreferrer"><span class="name">decclust</span><span class="desc">wallet cluster detection</span><span class="meta">&lt;10s</span></a>
     </div>
-  </div>
-  <div class="exp-item">
-    <div class="exp-date">2026 (Feb–Mar)</div>
+
     <div>
-      <div class="exp-company"><a href="https://traceback.cc" target="_blank" rel="noreferrer">Traceback</a></div>
-      <div class="exp-role">Developer</div>
-      <div class="exp-desc">Pushed automated QA features at a test automation startup — a deterministic agent for self-healing browser tests, a PR diff testing agent, and an intent-based testing agent.</div>
+      <h2>achievements</h2>
+      <a class="row" href="https://superteam.fun/earn/t/rachit_sol" target="_blank" rel="noopener noreferrer"><span class="name">solana foundation grant</span><span class="meta">$5,000</span></a>
+      <div class="row"><span class="name">cypherpunk hackathon</span><span class="desc">honorable mention</span><span class="meta">2025</span></div>
+      <div class="row"><span class="name">3 ai testing agents</span><span class="desc">shipped at traceback</span><span class="meta">2026</span></div>
     </div>
-  </div>
-  <div class="exp-item">
-    <div class="exp-date">Aug 2024 – Jan 2026</div>
-    <div>
-      <div class="exp-company">Freelance</div>
-      <div class="exp-role">Solana & Web3 Developer</div>
-      <div class="exp-desc">Built on-chain data ingestion and transformation pipelines for Solana execution and analytics systems. Worked directly with founders on protocol design, infrastructure decisions, and production deployment.</div>
-    </div>
-  </div>
-  <div class="exp-item">
-    <div class="exp-date">2023 – 2024</div>
-    <div>
-      <div class="exp-company">Community Contributor</div>
-      <div class="exp-role">RiseIn & Web3 Communities</div>
-      <div class="exp-desc">Hackathons, workshops, and developer initiatives across Web3 communities.</div>
-    </div>
-  </div>
-</section>
 
-<section class="projects-section">
-  <div class="section-label">Projects</div>
-  <div class="project-grid">
-    <div class="project-card">
-      <div class="project-num">01</div>
-      <div class="project-name">quicknode-solana-kit</div>
-      <div class="project-tagline">TypeScript SDK for QuickNode Solana Add-ons</div>
-      <div class="project-desc">npm package wrapping the full QuickNode add-on ecosystem into one clean SDK. Metaplex DAS queries, live priority fee estimates with auto-injection, add-on diagnostics, and persistent WebSocket connections.</div>
-      <div class="project-links"><a href="https://www.npmjs.com/package/quicknode-solana-kit" target="_blank">npm</a></div>
-      <div class="project-tech"><span>TypeScript</span><span>npm</span><span>Solana</span><span>QuickNode</span><span>WebSocket</span></div>
-    </div>
-    <div class="project-card">
-      <div class="project-num">02</div>
-      <div class="project-name">Intelleum</div>
-      <div class="project-tagline">Entity MEV Intelligence Layer on Solana</div>
-      <div class="project-desc">Reconstructs slot-level execution patterns and rotating wallets into persistent MEV actors. Built for protocols, LPs, and validators. Funded by a $5K Solana Foundation grant.</div>
-      <div class="project-links"><a href="https://www.intelleum.in/" target="_blank">live</a><a href="https://github.com/RachitSrivastava12/Intelleum" target="_blank">github</a><a href="https://www.youtube.com/watch?v=JlaIQEV9as0" target="_blank">video</a></div>
-      <div class="project-tech"><span>Solana</span><span>MEV</span><span>Data Pipelines</span><span>Analytics</span></div>
-    </div>
-    <div class="project-card">
-      <div class="project-num">03</div>
-      <div class="project-name">SolRef</div>
-      <div class="project-tagline">Go-To Resource for Solana Infrastructure</div>
-      <div class="project-desc">Deep-dive reference covering Solana data flow, execution pipeline, consensus, MEV, validator architecture, and RPC design. Consolidates primary sources from Solana docs, QuickNode, Helius, and Jito.</div>
-      <div class="project-links"><a href="https://www.solref.fun/" target="_blank">live</a><a href="https://github.com/RachitSrivastava12/SolRef" target="_blank">github</a></div>
-      <div class="project-tech"><span>Solana</span><span>Documentation</span><span>Infrastructure</span></div>
-    </div>
-    <div class="project-card">
-      <div class="project-num">04</div>
-      <div class="project-name">PumpTerminal</div>
-      <div class="project-tagline">Full Launch Alpha on Any pump.fun Mint</div>
-      <div class="project-desc">Paste any fresh pump.fun mint &#8594; get bonding curve progress, buy simulations with real 1% pump.fee, top 20 holders + whale concentration score, and scoped network congestion with real priority fees.</div>
-      <div class="project-links"><a href="https://www.pumpterms.fun/" target="_blank">live</a><a href="https://github.com/RachitSrivastava12/pump-terminal" target="_blank">github</a></div>
-      <div class="project-tech"><span>Solana</span><span>DeFi</span><span>pump.fun</span><span>Analytics</span></div>
-    </div>
-    <div class="project-card">
-      <div class="project-num">05</div>
-      <div class="project-name">DecClust</div>
-      <div class="project-tagline">Real-Time Solana Cluster Detector</div>
-      <div class="project-desc">Single-parent funding detection in &lt;10s with confidence scoring. Rug risk scoring, slot jitter labeling, dominant mint detection, live spend rate tracking, and multi-hop lineage tracking.</div>
-      <div class="project-links"><a href="https://dec-clust.vercel.app/" target="_blank">live</a><a href="https://github.com/RachitSrivastava12/dec-clust" target="_blank">github</a></div>
-      <div class="project-tech"><span>Solana</span><span>Wallet Analysis</span><span>Fraud Detection</span></div>
-    </div>
-    <div class="project-card">
-      <div class="project-num">06</div>
-      <div class="project-name">Transaction Fee Analyzer</div>
-      <div class="project-tagline">Did You Overpay?</div>
-      <div class="project-desc">Paste any tx signature &#8594; know if your priority fee was on point. Shows overpay/underpay vs today's median, compute unit analysis, and lamport diff against current median fee.</div>
-      <div class="project-links"><a href="https://transaction-score.vercel.app/" target="_blank">live</a><a href="https://github.com/RachitSrivastava12/transaction-score-quicknode" target="_blank">github</a></div>
-      <div class="project-tech"><span>Solana</span><span>QuickNode</span><span>Priority Fees</span><span>CU Analysis</span></div>
-    </div>
-    <div class="project-card">
-      <div class="project-num">07</div>
-      <div class="project-name">Prophet</div>
-      <div class="project-tagline">Real-Time Solana Prediction Markets Dashboard</div>
-      <div class="project-desc">1600+ live Kalshi prediction markets tokenized as SPL assets via dFlow. YES/NO price dashboard with 24h change, volume, open interest, and SSI staking benchmark.</div>
-      <div class="project-links"><a href="https://prophet-lilac.vercel.app/" target="_blank">live</a><a href="https://github.com/RachitSrivastava12/Prophet" target="_blank">github</a></div>
-      <div class="project-tech"><span>Solana</span><span>Prediction Markets</span><span>dFlow</span><span>SPL</span></div>
-    </div>
-    <div class="project-card">
-      <div class="project-num">08</div>
-      <div class="project-name">Signal Terminal</div>
-      <div class="project-tagline">Real-Time Solana DEX Trading Signal Engine</div>
-      <div class="project-desc">Live signal dashboard powered by Bitquery Kafka PROTO streams. Detects whale swaps ($10k+), new token launches, and volume spikes across Solana DEXs in real time.</div>
-      <div class="project-links"><a href="https://signal-six-lime.vercel.app/" target="_blank">live</a></div>
-      <div class="project-tech"><span>Solana</span><span>Kafka</span><span>Bitquery</span><span>Real-time</span></div>
-    </div>
-    <div class="project-card">
-      <div class="project-num">09</div>
-      <div class="project-name">Solana Referral System</div>
-      <div class="project-tagline">On-Chain Incentive Distribution</div>
-      <div class="project-desc">Smart contract-based referral system built with Anchor. On-chain incentive distribution using SPL tokens with verifiable reward transfers between users.</div>
-      <div class="project-links"><a href="https://solana-referral.vercel.app/" target="_blank">live</a><a href="https://github.com/RachitSrivastava12/SolanaReferral" target="_blank">github</a></div>
-      <div class="project-tech"><span>Anchor</span><span>SPL Tokens</span><span>Smart Contracts</span></div>
-    </div>
-    <div class="project-card">
-      <div class="project-num">10</div>
-      <div class="project-name">Solana Blockchain Explorer</div>
-      <div class="project-tagline">Multi-Network Explorer</div>
-      <div class="project-desc">Switch between Mainnet, Devnet, and Testnet. Real-time blocks and transactions with Phantom wallet integration for personal transaction history.</div>
-      <div class="project-links"><a href="https://solana-explorer-ten.vercel.app/" target="_blank">live</a><a href="https://github.com/RachitSrivastava12/SolanaExplorer" target="_blank">github</a></div>
-      <div class="project-tech"><span>Solana</span><span>Phantom</span><span>Multi-network</span></div>
-    </div>
-  </div>
-</section>
+    <footer>© 2026 rachit · gl bajaj, b.tech ai/ml</footer>
+  </section>
 
-<section class="stack-section">
-  <div class="section-label" style="text-align:center;">things i'm proud of</div>
-  <div style="max-width:600px;margin:0 auto;text-align:left;">
-    <div class="exp-item" style="grid-template-columns:60px 1fr;gap:20px;">
-      <div class="exp-date">2025</div>
-      <div>
-        <div class="exp-company" style="font-size:13px;">Solana Foundation Grant — $5,000</div>
-        <div class="exp-desc">For building <a href="https://www.intelleum.in/" target="_blank">Intelleum</a>, an MEV intelligence layer on Solana. <a href="https://superteam.fun/earn/t/rachit_sol" target="_blank">&#8594; superteam</a></div>
-      </div>
-    </div>
-    <div class="exp-item" style="grid-template-columns:60px 1fr;gap:20px;">
-      <div class="exp-date">2025</div>
-      <div>
-        <div class="exp-company" style="font-size:13px;">Solana Cypherpunk Hackathon — Honorable Mention</div>
-        <div class="exp-desc">Ingested, normalized, and served clean on-chain market data for the vwap engine <a href="https://www.opsonchain.com/" target="_blank">Opsonchain</a>.</div>
-      </div>
-    </div>
-    <div class="exp-item" style="grid-template-columns:60px 1fr;gap:20px;">
-      <div class="exp-date">2025</div>
-      <div>
-        <div class="exp-company" style="font-size:13px;">Shipped 3 AI testing agents at Traceback</div>
-        <div class="exp-desc">Deterministic agent, PR diff testing agent, intent-based testing agent — all pushed to production at <a href="https://traceback.cc" target="_blank">traceback.cc</a>.</div>
-      </div>
-    </div>
-    <div class="exp-item" style="grid-template-columns:60px 1fr;gap:20px;border-bottom:none;">
-      <div class="exp-date">2024</div>
-      <div>
-        <div class="exp-company" style="font-size:13px;">Published quicknode-solana-kit on npm</div>
-        <div class="exp-desc">TypeScript SDK wrapping the full QuickNode Solana add-on ecosystem. <a href="https://www.npmjs.com/package/quicknode-solana-kit" target="_blank">&#8594; npm</a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="stack-section">
-  <div class="section-label" style="text-align:center;">Stack</div>
-  <div class="stack-text">typescript · javascript · node.js · postgres · redis · APIs · backend systems · prediction markets · execution infrastructure · solana · anchor · rpc · indexers · data pipelines · graphql · docker</div>
-</section>
-
-<section>
-  <div class="section-label">Education</div>
-  <div class="edu-name">GL Bajaj Institute of Technology and Management</div>
-  <div class="edu-detail">B.Tech in Artificial Intelligence & Machine Learning — Greater Noida, India</div>
-</section>
-
-<footer>
-  <div class="footer-left">Rachit Srivastava<span>rachitsrivastava76@gmail.com</span></div>
-  <div class="footer-links">
-    <a href="/resume.pdf" target="_blank" rel="noopener">resume</a>
-    <a href="mailto:rachitsrivastava76@gmail.com">email</a>
-    <a href="https://x.com/Rachit_twts" target="_blank" aria-label="X"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.847h-7.406l-5.8-7.58-6.636 7.58H.476l8.6-9.821L0 1.153h7.594l5.243 6.933zm-1.29 19.491h2.039L6.486 3.24H4.298z"/></svg></a>
-    <a href="https://linkedin.com/in/rachit-dhh" target="_blank">linkedin</a>
-    <a href="https://github.com/RachitSrivastava12" target="_blank">github</a>
-  </div>
-</footer>
-
+</main>
 </body>
 </html>
