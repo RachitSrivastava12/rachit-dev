@@ -114,6 +114,16 @@ footer { font-family: var(--mono); font-size: 11px; color: var(--faint); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; opacity: 1 !important; transform: none !important; }
 }
+
+/* Project links share the original row height and divider. */
+.project-row { display: flex; align-items: center; gap: 10px; min-width: 0; border-bottom: 1px solid var(--line); }
+.project-row:last-child { border-bottom: 0; }
+.project-row > .row { flex: 1; min-width: 0; border-bottom: 0; }
+.github-link, .github-slot { flex: 0 0 16px; width: 16px; display: flex; align-items: center; justify-content: center; }
+.github-link { color: var(--faint); }
+.github-link:hover { color: var(--text); }
+.content { min-width: 0; }
+
 </style>
 </head>
 <body>
@@ -142,51 +152,39 @@ footer { font-family: var(--mono); font-size: 11px; color: var(--faint); }
       <div class="row"><span class="name">freelance</span><span class="desc">backend &amp; data systems</span><span class="meta">2024 – 2026</span></div>
     </div>
 
-   <div>
-  <h2>projects</h2>
-
-  <div class="project-row">
-    <a class="row" href="https://x.com/Rachit_twts/status/2128499180188639247" target="_blank" rel="noopener noreferrer">
-      <span class="name">GateMCP</span>
-      <span class="desc">an open-source security gateway for MCP</span>
-      <span class="meta">human approval for sensitive operations</span>
-    </a>
-    <a class="github-link" href="https://github.com/RachitSrivastava12/GateMCP" target="_blank" rel="noopener noreferrer">github ↗</a>
-  </div>
-
-  <div class="project-row">
-    <a class="row" href="https://opsdesk-kmu4.onrender.com" target="_blank" rel="noopener noreferrer">
-      <span class="name">OpsDesk</span>
-      <span class="desc">Autonomous AI customer support</span>
-      <span class="meta">built-in MCP server</span>
-    </a>
-    <a class="github-link" href="https://github.com/RachitSrivastava12/OpsDesk" target="_blank" rel="noopener noreferrer">github ↗</a>
-  </div>
-
-  <a class="row" href="https://www.intelleum.in/" target="_blank" rel="noopener noreferrer">
-    <span class="name">intelleum</span>
-    <span class="desc">mev entity intelligence</span>
-    <span class="meta">$5k grant</span>
-  </a>
-
-  <a class="row" href="https://dec-clust.vercel.app/" target="_blank" rel="noopener noreferrer">
-    <span class="name">decclust</span>
-    <span class="desc">wallet cluster detection</span>
-    <span class="meta">&lt;10s</span>
-  </a>
-
-  <a class="row" href="https://prophet-lilac.vercel.app/" target="_blank" rel="noopener noreferrer">
-    <span class="name">prophet</span>
-    <span class="desc">prediction markets dashboard</span>
-    <span class="meta">1.6k markets</span>
-  </a>
-
-  <a class="row" href="https://www.npmjs.com/package/quicknode-solana-kit" target="_blank" rel="noopener noreferrer">
-    <span class="name">quicknode-solana-kit</span>
-    <span class="desc">typescript sdk</span>
-    <span class="meta">npm</span>
-  </a>
-</div>
+    <div>
+      <h2>projects</h2>
+      <div class="project-row"><a class="row" href="https://x.com/Rachit_twts/status/2128499180188639247" rel="noopener noreferrer" target="_blank">
+<span class="name">GateMCP</span>
+<span class="desc">an open-source security gateway for MCP</span>
+<span class="meta">human approval</span>
+</a><a class="github-link" href="https://github.com/RachitSrivastava12/GateMCP" target="_blank" rel="noopener noreferrer" aria-label="GateMCP on GitHub" title="GateMCP on GitHub"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.57 0-1.23.44-2.23 1.16-3.02-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.7 10.7 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.69.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.33-2.64 5.28-5.15 5.56.4.35.76 1.03.76 2.08v3.11c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/></svg></a></div>
+      <div class="project-row"><a class="row" href="https://opsdesk-kmu4.onrender.com" rel="noopener noreferrer" target="_blank">
+<span class="name">OpsDesk</span>
+<span class="desc">Autonomous AI customer support</span>
+<span class="meta">MCP server</span>
+</a><a class="github-link" href="https://github.com/RachitSrivastava12/OpsDesk" target="_blank" rel="noopener noreferrer" aria-label="OpsDesk on GitHub" title="OpsDesk on GitHub"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.57 0-1.23.44-2.23 1.16-3.02-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.7 10.7 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.69.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.33-2.64 5.28-5.15 5.56.4.35.76 1.03.76 2.08v3.11c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/></svg></a></div>
+      <div class="project-row"><a class="row" href="https://www.intelleum.in/" rel="noopener noreferrer" target="_blank">
+<span class="name">intelleum</span>
+<span class="desc">mev entity intelligence</span>
+<span class="meta">$5k grant</span>
+</a><a class="github-link" href="https://github.com/RachitSrivastava12/Intelleum" target="_blank" rel="noopener noreferrer" aria-label="intelleum on GitHub" title="intelleum on GitHub"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.57 0-1.23.44-2.23 1.16-3.02-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.7 10.7 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.69.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.33-2.64 5.28-5.15 5.56.4.35.76 1.03.76 2.08v3.11c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/></svg></a></div>
+      <div class="project-row"><a class="row" href="https://dec-clust.vercel.app/" rel="noopener noreferrer" target="_blank">
+<span class="name">decclust</span>
+<span class="desc">wallet cluster detection</span>
+<span class="meta">&lt;10s</span>
+</a><a class="github-link" href="https://github.com/RachitSrivastava12/dec-clust" target="_blank" rel="noopener noreferrer" aria-label="decclust on GitHub" title="decclust on GitHub"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.57 0-1.23.44-2.23 1.16-3.02-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.7 10.7 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.69.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.33-2.64 5.28-5.15 5.56.4.35.76 1.03.76 2.08v3.11c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/></svg></a></div>
+      <div class="project-row"><a class="row" href="https://prophet-lilac.vercel.app/" rel="noopener noreferrer" target="_blank">
+<span class="name">prophet</span>
+<span class="desc">prediction markets dashboard</span>
+<span class="meta">1.6k markets</span>
+</a><span class="github-slot" aria-hidden="true"></span></div>
+      <div class="project-row"><a class="row" href="https://www.npmjs.com/package/quicknode-solana-kit" rel="noopener noreferrer" target="_blank">
+<span class="name">quicknode-solana-kit</span>
+<span class="desc">typescript sdk</span>
+<span class="meta">npm</span>
+</a><span class="github-slot" aria-hidden="true"></span></div>
+    </div>
 
     <div>
       <h2>achievements</h2>
